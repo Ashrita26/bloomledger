@@ -22,7 +22,7 @@ An offline-ready personal budgeting and expense tracker built for both phones an
 - **Cloud Sync & Auth:** Firebase Authentication (Google Sign-In) & Cloud Firestore (IndexedDB offline persistence)
 ## Open & Install
 
-- **Live App (Phone & Laptop):** `<paste your published app link here>`
+- **Live App (Phone & Laptop):** `https://bloomledger.ai.studio
 
 ### On Phone
 - **Android (Chrome):** Open the live link → tap the **⋮ menu** → **Install app** (or **Add to Home screen**).
