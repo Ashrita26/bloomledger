@@ -20,3 +20,15 @@ An offline-ready personal budgeting and expense tracker built for both phones an
 - **Excel Import / Export:** SheetJS (`xlsx`)
 - **Offline & PWA:** `vite-plugin-pwa` (Workbox service worker + Web App Manifest)
 - **Cloud Sync & Auth:** Firebase Authentication (Google Sign-In) & Cloud Firestore (IndexedDB offline persistence)
+## Open & Install
+
+- **Live App (Phone & Laptop):** `<paste your published app link here>`
+
+### On Phone
+- **Android (Chrome):** Open the live link → tap the **⋮ menu** → **Install app** (or **Add to Home screen**).
+- **iPhone (Safari):** Open the live link → tap **Share** → **Add to Home Screen** → **Add**.
+
+### On Laptop
+- **Chrome / Edge:** Open the live link → click the **Install** icon in the address bar (or **Menu → Install BloomLedger**).
+
+> Sign in with the same Google account on both your phone and laptop to keep your budgets, categories, and transactions synced across devices.
